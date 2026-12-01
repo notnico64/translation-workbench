@@ -1,0 +1,4 @@
+interface:
+  display_name: "novel translation workbench"
+  short_description: "Translate novels, review chapters, and build EPUBs"
+  default_prompt: "Use $novel-translation-workbench to start or continue a novel translation project."
